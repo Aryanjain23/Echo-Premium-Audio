@@ -1,0 +1,6 @@
+{
+  "name": "Echo - Premium Audio",
+  "description": "A sleek, dark-mode audio streaming app with playlist management, interactive music playback, search, category browsing, and library features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

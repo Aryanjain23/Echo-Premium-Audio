@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/auth/spotify/login", "destination": "/api/auth/spotify/login" },
+    { "source": "/api/auth/spotify/callback", "destination": "/api/auth/spotify/callback" },
+    { "source": "/auth/callback", "destination": "/api/auth/spotify/callback" }
+  ]
+}
